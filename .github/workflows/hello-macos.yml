@@ -1,0 +1,19 @@
+
+name: My First macOS Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  hello:
+    runs-on: macos-latest
+
+    steps:
+      - name: Show macOS version
+        run: sw_vers
+
+      - name: Show Swift version
+        run: swift --version
+
+      - name: Print success message
+        run: echo "Hello from GitHub macOS!"
